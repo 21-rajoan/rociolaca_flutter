@@ -13,6 +13,8 @@ class GetAllEchoValueModel {
     this.code,
   });
 
+  ///>>>>>>>>>>>>>>>>>>>>>> new commit here >>>>>>>>>>>>>>>>>>>>>>>>>>>
+
   factory GetAllEchoValueModel.fromRawJson(String str) => GetAllEchoValueModel.fromJson(json.decode(str));
 
   String toRawJson() => json.encode(toJson());
